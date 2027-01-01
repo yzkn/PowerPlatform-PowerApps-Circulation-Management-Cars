@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppModule>
+  <UniqueName>ya_Kyusoku</UniqueName>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <WebResourceId>953b9fac-1e5e-e611-80d6-00155ded156f</WebResourceId>
+  <OptimizedFor></OptimizedFor>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <FormFactor>1</FormFactor>
+  <ClientType>4</ClientType>
+  <NavigationType>0</NavigationType>
+  <AppModuleComponents>
+    <AppModuleComponent type="1" schemaName="ya_car" />
+    <AppModuleComponent type="1" schemaName="ya_carreservation" />
+    <AppModuleComponent type="1" schemaName="ya_comment" />
+    <AppModuleComponent type="1" schemaName="ya_manufacturer" />
+    <AppModuleComponent type="1" schemaName="ya_model" />
+    <AppModuleComponent type="26" id="{80109349-e0bc-4c93-929c-631445fd82fa}" />
+    <AppModuleComponent type="26" id="{831fd6d2-6f84-5dea-9655-925c173685b6}" />
+    <AppModuleComponent type="26" id="{bc61c5b4-36b3-4015-a932-0eec765f7f83}" />
+    <AppModuleComponent type="26" id="{68993f30-a92c-44a1-a151-36941decb82e}" />
+    <AppModuleComponent type="26" id="{06fb6225-c4a8-40ca-bdc2-59d6be1cbf67}" />
+    <AppModuleComponent type="60" id="{6690e959-ddb3-48a1-8008-0fb0455262f1}" />
+    <AppModuleComponent type="60" id="{a28358a4-949a-4faf-b4c9-8b8b7836c8ee}" />
+    <AppModuleComponent type="60" id="{50a55136-7a60-491a-960b-ff1560b84c31}" />
+    <AppModuleComponent type="60" id="{92b81aad-96b2-4074-b04b-99bab5c8b366}" />
+    <AppModuleComponent type="62" schemaName="ya_Kyusoku" />
+  </AppModuleComponents>
+  <AppModuleRoleMaps>
+    <Role id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
+    <Role id="{627090ff-40a3-4053-8790-584edc5be201}" />
+  </AppModuleRoleMaps>
+  <LocalizedNames>
+    <LocalizedName description="Kyusoku" languagecode="1041" />
+  </LocalizedNames>
+</AppModule>

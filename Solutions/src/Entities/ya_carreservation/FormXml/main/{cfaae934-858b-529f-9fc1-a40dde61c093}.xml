@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{cfaae934-858b-529f-9fc1-a40dde61c093}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{723666da-28e1-5d20-97b4-2dff77c09472}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{29b2aa60-c464-5647-a072-e4a92ccb0615}" name="General"><labels><label description="予約" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{2ee4af9e-3ad8-5157-a065-16bb6b7e23fb}"><labels><label description="ID" languagecode="1041" /></labels><control id="ya_id" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_id" disabled="true" /></cell></row>
+<row><cell id="{8de1a893-39bf-536f-b25e-de01229c252a}"><labels><label description="Car" languagecode="1041" /></labels><control id="ya_car" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_car" /></cell></row>
+<row><cell id="{ab61e568-7630-5bfa-86d6-6cb18ba5308a}"><labels><label description="StartsOn" languagecode="1041" /></labels><control id="ya_startson" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_startson" /></cell></row>
+<row><cell id="{61fdce88-89a3-5fcd-9eab-2e3a15e52f9b}"><labels><label description="EndsOn" languagecode="1041" /></labels><control id="ya_endson" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_endson" /></cell></row>
+<row><cell id="{0c91b931-0a0f-595c-98c4-af2bef57e3ab}"><labels><label description="UseStatus" languagecode="1041" /></labels><control id="ya_usestatus" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_usestatus" /></cell></row>
+<row><cell id="{aa4d4fdb-be71-555f-b70c-5e447f4aaeac}"><labels><label description="UserName" languagecode="1041" /></labels><control id="ya_username" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_username" /></cell></row>
+<row><cell id="{e10c887f-c6bf-5f73-9cb5-7e2228895533}"><labels><label description="UserEmail" languagecode="1041" /></labels><control id="ya_useremail" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_useremail" /></cell></row>
+<row><cell id="{9bd66cc3-a522-59bc-b63c-5b4ff066f6a5}"><labels><label description="Purpose" languagecode="1041" /></labels><control id="ya_purpose" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_purpose" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+      <formLibraries>
+        <Library name="ya_kyusoku_form.js" libraryUniqueId="{f11bc0dd-4167-58d5-8996-8d2581d24815}" />
+      </formLibraries>
+      <events>
+        <event name="onload" application="false" active="false">
+          <Handlers>
+            <Handler functionName="KyusokuForm.onLoad" libraryName="ya_kyusoku_form.js" handlerUniqueId="{4bce8288-8560-5a4c-8a51-bd6f90fd74e5}" enabled="true" parameters="" passExecutionContext="true" />
+          </Handlers>
+        </event>
+      </events>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

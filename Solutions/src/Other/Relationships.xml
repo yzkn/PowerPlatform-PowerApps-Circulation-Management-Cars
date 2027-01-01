@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_ya_car" />
+  <EntityRelationship Name="business_unit_ya_comment" />
+  <EntityRelationship Name="business_unit_ya_manufacturer" />
+  <EntityRelationship Name="business_unit_ya_model" />
+  <EntityRelationship Name="lk_ya_car_createdby" />
+  <EntityRelationship Name="lk_ya_car_modifiedby" />
+  <EntityRelationship Name="lk_ya_comment_createdby" />
+  <EntityRelationship Name="lk_ya_comment_modifiedby" />
+  <EntityRelationship Name="lk_ya_manufacturer_createdby" />
+  <EntityRelationship Name="lk_ya_manufacturer_modifiedby" />
+  <EntityRelationship Name="lk_ya_model_createdby" />
+  <EntityRelationship Name="lk_ya_model_modifiedby" />
+  <EntityRelationship Name="owner_ya_car" />
+  <EntityRelationship Name="owner_ya_comment" />
+  <EntityRelationship Name="owner_ya_manufacturer" />
+  <EntityRelationship Name="owner_ya_model" />
+  <EntityRelationship Name="team_ya_car" />
+  <EntityRelationship Name="team_ya_comment" />
+  <EntityRelationship Name="team_ya_manufacturer" />
+  <EntityRelationship Name="team_ya_model" />
+  <EntityRelationship Name="user_ya_car" />
+  <EntityRelationship Name="user_ya_comment" />
+  <EntityRelationship Name="user_ya_manufacturer" />
+  <EntityRelationship Name="user_ya_model" />
+  <EntityRelationship Name="ya_Car_ya_Model_ya_Model" />
+  <EntityRelationship Name="ya_Comment_ya_Car_ya_Car" />
+  <EntityRelationship Name="ya_Model_ya_Manufacturer_ya_Manufacturer" />
+  <EntityRelationship Name="ya_carreservation_ya_car_ya_car" />
+</EntityRelationships>
