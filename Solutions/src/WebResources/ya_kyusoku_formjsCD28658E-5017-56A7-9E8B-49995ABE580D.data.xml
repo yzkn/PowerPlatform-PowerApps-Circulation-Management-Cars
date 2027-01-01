@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WebResource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <WebResourceId>{cd28658e-5017-56a7-9e8b-49995abe580d}</WebResourceId>
+  <Name>ya_kyusoku_form.js</Name>
+  <DisplayName>社用車貸出管理のフォーム</DisplayName>
+  <WebResourceType>3</WebResourceType>
+  <IntroducedVersion>1.1.0.0</IntroducedVersion>
+  <IsEnabledForMobileClient>0</IsEnabledForMobileClient>
+  <IsAvailableForMobileOffline>0</IsAvailableForMobileOffline>
+  <IsCustomizable>1</IsCustomizable>
+  <CanBeDeleted>1</CanBeDeleted>
+  <IsHidden>0</IsHidden>
+  <FileName>/WebResources/ya_kyusoku_formjsCD28658E-5017-56A7-9E8B-49995ABE580D</FileName>
+</WebResource>
